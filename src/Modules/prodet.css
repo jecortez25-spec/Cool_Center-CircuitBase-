@@ -1,0 +1,17 @@
+li{
+    text-decoration: none;
+    list-style:none;
+}
+
+.btn-agregar{
+    height: 28px;
+    max-width: fit-content;
+    background-color: dimgray;
+    border-style: none;
+    border-radius: 8px;
+}
+
+img{
+    border-style: none;
+}
+

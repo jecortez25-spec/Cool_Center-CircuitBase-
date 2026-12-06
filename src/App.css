@@ -1,0 +1,318 @@
+#Mainer{
+  display: flex;
+  justify-content: space-between  ;
+  margin-top: 34px;
+}
+
+#productos{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+  padding: 15px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 6px;
+  max-width: 80%;
+}
+
+.tarjeta-celular{
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 16px;
+  border-color: black;
+  margin: 5px;
+  padding: 10px;
+  background-color: rgba(150, 165, 160, 0.664);
+  color: white;
+  font-size: 12px;
+  width: 140px;
+  height: 190px;
+  transform: transform 0.3s ease;
+}
+
+.imgprd{
+  max-width: 95px;
+  height: 100px;
+  width: 100%;
+  transition: transform 0.3s ease;
+  border-radius: 0px;
+}
+
+.imgprd:hover{
+  transform: scale(1.1);
+}
+
+.tarjeta-celular:hover{
+  font-size: 14px;
+  transform: scale(1.1);
+}
+
+#Centro{
+  border-width: 1px;
+  border-style: solid;
+  border-color: black;
+  box-sizing: border-box;
+  background-color: rgb(101, 101, 121);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.Carrito{
+  font-family: "fontawesome";
+  text-align: center;
+  background-color: rgba(86, 128, 128, 0.26);
+  border-radius: 10px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: black;
+  margin-right: 5px;
+  height: 80%;
+}
+
+h2{
+  margin-left: 5px;
+  cursor:default;
+  font-size: 32px;
+}
+
+.carro{
+  max-width: 20px;
+}
+
+.Carrito:hover{
+   background-color: rgba(103, 133, 133, 0.315);
+   cursor: pointer;
+}
+
+.Overlaid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  margin-bottom: 30px;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.closebtn {
+  margin-top: 25px;
+  width: 90%;
+  max-width: 500px;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.close-btn {
+  background: #ff585886;
+  color: rgb(197, 197, 197);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.content {
+  background: rgb(168, 168, 168);
+  color: #111;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+
+.content img {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+#ntmr{
+  color: black;
+}
+
+.listcar{
+  display:flex;
+  flex-wrap: wrap;
+}
+
+.itemcar{
+  margin-top: 5px;
+  width:230px;
+  padding: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  border-color: black;
+}
+
+.itemcar h3{
+  color: black;
+}
+
+.precioun{
+  color: black;
+}
+
+.subt{
+  color: black;
+}
+
+.itemcar span{
+  color: black;
+}
+.fondologin{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 99999;
+}
+
+.ventanalogin{
+  position: relative;
+  width: 70%;
+  max-width: 1200px;
+  height: 95vh;
+  overflow: auto;
+}
+
+.cerrarlogin{
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 100000;
+}
+
+.cerrarlogin:hover{
+  background: #d63636;
+}
+
+.btn-volver{
+  height: 24px;
+}
+
+h3{color: black;}
+strong{color:black;}
+.rescar p{
+  color:black;
+}
+
+.ticket button{
+  height: 24px;
+  margin-left: 5px;
+  margin-top: 5px;
+}
+
+.ticket input{
+  height: 24px;
+  background-color: beige;
+  color: black;
+  width: 90%;
+  border-style: inset;
+  border-width: 2px;
+  border-radius: 5px;
+}
+
+.Ticket button{
+  height: 24px;
+}
+
+
+@media print {
+  body * {
+    visibility: hidden;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+
+  .ticket-recibo,
+  .ticket-recibo * {
+    visibility: visible;
+  }
+
+  .ticket-recibo {
+    position: absolute;
+    left: 20%;
+    top: 0;
+    width: 100%;
+    max-width: 400px; 
+    border: none;
+  }
+
+
+  .ticket-recibo button {
+    display: none;
+  }
+}
+
+
+
+#productos-contenedor{
+  width:80%;
+}
+
+.filtros{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:15px;
+
+  padding:15px;
+
+  margin-bottom:10px;
+}
+
+.input-busqueda{
+  width:300px;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+  margin-right: 10px;
+  background:#d9d9d9;
+}
+
+.select-filtro{
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  background:#d9d9d9;
+  margin-right: 10px;
+  cursor:pointer;
+}
+
+.barra-filtros{
+margin-top: 20px;
+}

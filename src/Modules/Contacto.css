@@ -1,0 +1,53 @@
+.contacto-container{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:25px;
+}
+
+.contacto-card{
+    width:500px;
+    background:#122235;
+    border:1px solid #00aaff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:
+    0 0 10px rgba(0,170,255,.6),
+    0 0 25px rgba(0,170,255,.3);
+}
+
+.contacto-titulo{
+    color:white !important;
+    text-align:left;
+    padding:20px;
+    margin:0;
+}
+
+.contacto-subtitulo{
+    color:white;
+    text-align:left;
+    padding:20px;
+    margin:0;
+}
+
+.separador{
+    width:100%;
+    border-top:1px solid rgba(255,255,255,.15);
+}
+
+.item-contacto{
+    display:block;
+    padding:20px;
+    text-decoration:none;
+    color:#390b64;
+    font-weight:bold;
+    font-size:22px;
+    border-top:1px solid rgba(255,255,255,.10);
+    transition:.3s;
+}
+
+.item-contacto:hover{
+    background:#1A3048;
+    color:white;
+}
